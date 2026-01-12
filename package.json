@@ -2,19 +2,40 @@
   "name": "hardhat",
   "version": "1.0.0",
   "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:polygon_amoy": "hardhat run scripts/deploy.ts --network polygon_amoy",
+    "deploy:polygon_mainnet": "hardhat run scripts/deploy.ts --network polygon_mainnet",
+    "mint:polygon_amoy": "hardhat run scripts/mint.ts --network polygon_amoy",
+    "mint:polygon_mainnet": "hardhat run scripts/mint.ts --network polygon_mainnet",
+    "batch-mint:polygon_amoy": "hardhat run scripts/batchMint.ts --network polygon_amoy",
+    "info": "hardhat run scripts/getNFTInfo.ts --network polygon_amoy"
+  },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "^4.0.4",
+    "@nomicfoundation/hardhat-ethers-chai-matchers": "^3.0.2",
     "@nomicfoundation/hardhat-ignition": "^3.0.6",
+    "@nomicfoundation/hardhat-ignition-ethers": "^3.0.6",
+    "@nomicfoundation/hardhat-keystore": "^3.0.3",
+    "@nomicfoundation/hardhat-mocha": "^3.0.9",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.3",
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.2",
-    "@types/chai": "^4.3.20",
+    "@nomicfoundation/hardhat-typechain": "^3.0.1",
+    "@nomicfoundation/hardhat-verify": "^3.0.8",
+    "@nomicfoundation/ignition-core": "^3.0.6",
+    "@types/chai": "^5.2.3",
     "@types/chai-as-promised": "^8.0.2",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.19.5",
-    "chai": "^5.3.3",
+    "@types/node": "^25.0.6",
+    "chai": "^6.2.2",
     "ethers": "^6.16.0",
     "forge-std": "github:foundry-rs/forge-std#v1.9.4",
     "hardhat": "^3.1.3",
     "mocha": "^11.7.5",
-    "typescript": "~5.8.0"
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3"
   }
 }
